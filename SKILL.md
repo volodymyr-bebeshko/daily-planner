@@ -1,39 +1,39 @@
 ---
-name: adhd-daily-planner
-version: 1.0.0
-description: Bullet journal style daily planner for ADHD brains. Time-blindness friendly with migration support, rapid logging, and dopamine-friendly design.
+name: daily-planner
+version: 1.1.0
+description: Bullet journal style daily planner. Time-blindness friendly with migration support, rapid logging, and dopamine-friendly design.
 homepage: https://adhd-founder.com
 author: ADHD-founder.com
 license: MIT
-keywords: [adhd, planner, bullet-journal, daily, productivity, time-blindness, bujo]
+keywords: [planner, bullet-journal, daily, productivity, time-blindness, bujo]
 metadata:
   clawdbot:
     emoji: "📝🧠"
-    tags: ["adhd", "planner", "bullet-journal", "daily", "productivity", "time-blindness"]
+    tags: ["planner", "bullet-journal", "daily", "productivity", "time-blindness"]
     category: productivity
     requires: {}
     optional:
       persistence: "For task migration and history"
       notifications: "For time reminders"
     examples:
-      - "/adhd-planner today"
-      - "/adhd-planner plan"
-      - "/adhd-planner reflect"
-      - "/adhd-planner migrate"
-    related_skills: ["adhd-body-doubling"]
+      - "/daily-planner today"
+      - "/daily-planner plan"
+      - "/daily-planner reflect"
+      - "/daily-planner migrate"
+    related_skills: ["body-doubling"]
 ---
 
-# ADHD Daily Planner 📝🧠
+# Daily Planner 📝🧠
 
-**Bullet Journal Style Planning for the ADHD Brain**  
+**Bullet Journal Style Planning**  
 *"Time-blindness friendly. Migration supported. Dopamine optimized."*
 
 ---
 
 ## What This Skill Does
 
-Provides a bullet journal (BuJo) style daily planning system specifically designed for ADHD brains:
-- 📝 **Rapid logging** with ADHD-friendly symbols
+Provides a bullet journal (BuJo) style daily planning system designed for flexible, energy-aware brains:
+- 📝 **Rapid logging** with friendly symbols
 - ⏰ **Time-blindness protection** (relative times, not absolute)
 - 🔄 **Task migration** (carry unfinished tasks forward)
 - 🎯 **Daily intent** (morning: "What ONE thing must happen?")
@@ -53,9 +53,9 @@ Provides a bullet journal (BuJo) style daily planning system specifically design
 
 ---
 
-## Why Bullet Journal for ADHD?
+## Why Bullet Journal?
 
-Traditional planners fail ADHD brains because:
+Traditional planners fail flexible brains because:
 - ✗ Rigid time slots (we're time-blind)
 - ✗ Fixed layouts (we need flexibility)
 - ✗ No migration (unfinished = failure)
@@ -75,17 +75,17 @@ Traditional planners fail ADHD brains because:
 
 | Command | Description |
 |---------|-------------|
-| `/adhd-planner today` | View today's swim lanes and tasks |
-| `/adhd-planner plan` | Morning intent setting + rapid log |
-| `/adhd-planner reflect` | Evening reflection + what worked |
-| `/adhd-planner migrate` | Carry unfinished tasks forward |
-| `/adhd-planner log [task]` | Quick add to today's log |
-| `/adhd-planner done [task]` | Mark task complete |
-| `/adhd-planner dopamine` | Show dopamine menu for rewards |
+| `/daily-planner today` | View today's swim lanes and tasks |
+| `/daily-planner plan` | Morning intent setting + rapid log |
+| `/daily-planner reflect` | Evening reflection + what worked |
+| `/daily-planner migrate` | Carry unfinished tasks forward |
+| `/daily-planner log [task]` | Quick add to today's log |
+| `/daily-planner done [task]` | Mark task complete |
+| `/daily-planner dopamine` | Show dopamine menu for rewards |
 
 ---
 
-## Bullet Journal Symbols (ADHD-Adapted)
+## Bullet Journal Symbols
 
 ### Core Symbols
 | Symbol | Meaning | Usage |
@@ -114,7 +114,7 @@ Traditional planners fail ADHD brains because:
 
 ## The Swim Lane System 🏊
 
-Instead of time blocks (which ADHD brains ignore), we use **context-based swim lanes:**
+Instead of time blocks (which flexible brains ignore), we use **context-based swim lanes:**
 
 ### Default Swim Lanes
 ```
@@ -142,7 +142,7 @@ Instead of time blocks (which ADHD brains ignore), we use **context-based swim l
 
 ## Daily Workflow
 
-### Morning: `/adhd-planner plan`
+### Morning: `/daily-planner plan`
 
 ```
 🌅 DAILY INTENT - [Date]
@@ -192,7 +192,7 @@ Instead of time blocks (which ADHD brains ignore), we use **context-based swim l
 [Select from dopamine menu]
 ```
 
-### During Day: `/adhd-planner today`
+### During Day: `/daily-planner today`
 
 ```
 📋 TODAY'S SWIM LANES - [Date]
@@ -224,7 +224,7 @@ Instead of time blocks (which ADHD brains ignore), we use **context-based swim l
 "Next micro-step: [specific actionable thing]"
 ```
 
-### Evening: `/adhd-planner reflect`
+### Evening: `/daily-planner reflect`
 
 ```
 🌙 EVENING REFLECTION - [Date]
@@ -328,7 +328,7 @@ We use: "Email (morning block), Meeting (when alert)"
 ### Transition Buffers
 ```
 ⚠️ BETWEEN TASKS:
-• 5-min buffer (ADHD time blindness needs this)
+• 5-min buffer (time blindness needs this)
 • "What am I doing next?" reminder
 • Location/context check
 ```
@@ -415,7 +415,7 @@ Create custom collections for recurring themes:
 ## File Structure
 
 ```
-~/.openclaw/skills/adhd-daily-planner/
+~/.openclaw/skills/daily-planner/
 ├── daily/
 │   ├── 2026-02-03.md
 │   ├── 2026-02-04.md
@@ -453,11 +453,11 @@ Create custom collections for recurring themes:
 
 ## Integration with Body Doubling
 
-Use together for maximum ADHD support:
+Use together for maximum focus support:
 
 ```
 Morning:
-  /adhd-planner plan → Get your ONE thing
+  /daily-planner plan → Get your ONE thing
   
 During day:
   /body-doubling start 50 → Work on ONE thing
@@ -467,13 +467,13 @@ Stuck?
   
 Evening:
   /body-doubling done → Session autopsy
-  /adhd-planner reflect → Daily reflection
-  /adhd-planner migrate → Carry forward
+  /daily-planner reflect → Daily reflection
+  /daily-planner migrate → Carry forward
 ```
 
 ---
 
-## The ADHD-Planner Promise
+## The Daily Planner Promise
 
 > "This planner adapts to your brain, not the other way around. Migration is strategy, not failure. Your ONE thing matters more than your todo list."
 
@@ -481,4 +481,4 @@ Evening:
 
 ---
 
-*Part of the ADHD-founder.com ecosystem - German Engineering for the ADHD Brain*
+*Part of the ADHD-founder.com ecosystem - German Engineering for Flexible Brains*
