@@ -1,11 +1,11 @@
-# ADHD Daily Planner 📝🧠
+# Daily Planner 📝🧠
 
-**Bullet Journal Style Planning for the ADHD Brain**  
+**Bullet Journal Style Planning**  
 *"Time-blindness friendly. Migration supported. Dopamine optimized."*
 
 ## What This Does
 
-A BuJo-style planner designed specifically for ADHD brains:
+A BuJo-style planner designed for flexible, energy-aware brains:
 - 📝 **Rapid logging** with visual symbols
 - ⏰ **No absolute times** - relative time markers only
 - 🔄 **Task migration** - unfinished tasks carry forward (not failure!)
@@ -27,12 +27,12 @@ A BuJo-style planner designed specifically for ADHD brains:
 
 | Command | Description |
 |---------|-------------|
-| `/adhd-planner today` | View today's swim lanes |
-| `/adhd-planner plan` | Morning intent + rapid log |
-| `/adhd-planner reflect` | Evening reflection |
-| `/adhd-planner migrate` | Migrate unfinished tasks |
-| `/adhd-planner log [task]` | Quick add task |
-| `/adhd-planner done [task]` | Mark complete |
+| `/daily-planner today` | View today's swim lanes |
+| `/daily-planner plan` | Morning intent + rapid log |
+| `/daily-planner reflect` | Evening reflection |
+| `/daily-planner migrate` | Migrate unfinished tasks |
+| `/daily-planner log [task]` | Quick add task |
+| `/daily-planner done [task]` | Mark complete |
 
 ## Key Symbols
 
@@ -66,18 +66,18 @@ Moving tasks forward is **strategy, not failure**.
 
 ## Daily Workflow
 
-1. **Morning** `/adhd-planner plan`
+1. **Morning** `/daily-planner plan`
    - Set ONE thing that must happen
    - Rapid log everything
    - Sort into swim lanes
    - Pick dopamine rewards
 
-2. **Day** `/adhd-planner today`
+2. **Day** `/daily-planner today`
    - Work from appropriate swim lane
    - No rigid times - match your energy
    - Use body doubling for hard tasks
 
-3. **Evening** `/adhd-planner reflect`
+3. **Evening** `/daily-planner reflect`
    - List wins
    - Note what worked/didn't
    - Migrate unfinished tasks
@@ -85,7 +85,7 @@ Moving tasks forward is **strategy, not failure**.
 
 ## Integration
 
-Works great with `adhd-body-doubling`:
+Works great with `body-doubling`:
 ```
 /plan → Get your ONE thing
 /body-doubling start 50 → Work on it
@@ -95,13 +95,9 @@ Works great with `adhd-body-doubling`:
 ## File Structure
 
 ```
-~/.openclaw/skills/adhd-daily-planner/
+~/.openclaw/skills/daily-planner/
 ├── daily/YYYY-MM-DD.md
 ├── monthly/YYYY-MM.md
 ├── collections/
 └── templates/
 ```
-
----
-
-*Part of ADHD-founder.com - German Engineering for the ADHD Brain*

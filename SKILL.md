@@ -21,6 +21,7 @@ metadata:
       - "/daily-planner reflect"
       - "/daily-planner migrate"
     related_skills: ["body-doubling"]
+  motto: "German Engineering for Flexible Brains"
 ---
 
 # Daily Planner 📝🧠
@@ -478,7 +479,3 @@ Evening:
 > "This planner adapts to your brain, not the other way around. Migration is strategy, not failure. Your ONE thing matters more than your todo list."
 
 **No rigid schedules. No time-shaming. Just flexible, dopamine-friendly planning.**
-
----
-
-*Part of the ADHD-founder.com ecosystem - German Engineering for Flexible Brains*
